@@ -1,0 +1,12 @@
+{
+    "display_name": "Scene Clock Beta",
+    "loading_order": 10,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "Yushik",
+    "version": "0.5.0-beta.1",
+    "homePage": "https://github.com/yushikIgarasi/SillyTavern-SceneClock-Beta",
+    "auto_update": false
+}

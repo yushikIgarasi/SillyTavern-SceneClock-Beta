@@ -1,0 +1,116 @@
+/* Scene Clock — uses SillyTavern's own theme variables and classes so it matches any theme. */
+
+.scene-clock-beta .scb-block {
+    margin: 10px 0;
+}
+
+.scene-clock-beta .scb-title {
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.scene-clock-beta .scb-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: flex-end;
+    margin-bottom: 6px;
+}
+
+.scene-clock-beta .scb-field {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    flex: 1 1 140px;
+    margin: 6px 0;
+}
+
+.scene-clock-beta .scb-hint {
+    display: block;
+    opacity: 0.7;
+    margin: 2px 0 6px;
+}
+
+.scene-clock-beta .scb-preview {
+    margin: 0;
+    padding: 8px 10px;
+    border-radius: 6px;
+    background: var(--black30a, rgba(0, 0, 0, 0.3));
+    white-space: pre-wrap;
+    word-break: break-word;
+    font-family: inherit;
+}
+
+.scene-clock-beta .scb-clock {
+    margin: 10px 0;
+    padding: 10px 12px;
+    border-radius: 6px;
+    background: var(--black30a, rgba(0, 0, 0, 0.3));
+    text-align: center;
+}
+
+.scene-clock-beta .scb-clock-time {
+    font-size: 1.8em;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.scene-clock-beta .scb-clock-pause,
+.scene-clock-beta .scb-hud-check {
+    opacity: 0.7;
+    font-size: 0.85em;
+}
+
+.scene-clock-beta .scb-seg {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.scene-clock-beta .scb-seg .menu_button {
+    flex: 1 1 auto;
+    margin: 0;
+    text-align: center;
+    opacity: 0.6;
+}
+
+.scene-clock-beta .scb-seg .menu_button.scb-active {
+    opacity: 1;
+    font-weight: 600;
+    outline: 1px solid var(--SmartThemeQuoteColor, currentColor);
+}
+
+.scb-hud {
+    position: fixed;
+    top: calc(var(--topBarBlockSize, 40px) + 8px);
+    right: 12px;
+    z-index: 30;
+    max-width: 240px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    background: var(--SmartThemeBlurTintColor, rgba(0, 0, 0, 0.7));
+    color: var(--SmartThemeBodyColor, inherit);
+    text-align: center;
+    pointer-events: none;
+}
+
+.scb-hud .scb-hud-check {
+    margin-top: 4px;
+    text-align: left;
+}
+
+.scb-hud .scb-hud-check:empty {
+    display: none;
+}
+
+.scene-clock-beta .scb-advanced {
+    margin-top: 10px;
+}
+
+.scene-clock-beta .scb-advanced summary {
+    cursor: pointer;
+    padding: 4px 0;
+}
+
+.scene-clock-beta #scb_panel_check { margin-top: 6px; text-align: left; white-space: pre-wrap; overflow-wrap: anywhere; }
+.scene-clock-beta #scb_panel_check:empty { display: none; }
